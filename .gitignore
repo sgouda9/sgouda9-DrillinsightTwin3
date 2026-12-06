@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.npm-cache/
+pipeline-data/*.sqlite
+pipeline-data/*.sqlite-shm
+pipeline-data/*.sqlite-wal
+pipeline-data/*.db
+pipeline-data/*.db-shm
+pipeline-data/*.db-wal
